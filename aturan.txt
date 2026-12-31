@@ -1,0 +1,8 @@
+g/nxkydbiYPIaaPDuTZHnCjKfUWq1zTPm3MfZWZ0UNh9pbKVDkgp8ndFQzz4e/2sRHhyTkN3JSpr0l//6hoa1S+3hghevOkBMAg2bQWS4uhkqyI4j7os1EzeZXR7TgUSCm6sXf9Mk55VCvAnE4V5AvBSxufy75DWSUZeA1cr78TTRTrnoUHCqbroTN7gyD6vDpy8Sr3bW7WgkHNegBKYZGNxJqUr4z9chtujNtMzMVSmOiWzrJTq/PszlmOgf7ccJ/Fh+3Z7Bi6+N9oztXcFZQY8C52UTOoBVZFWIev0JoKNr7+39I+REoUyz6UAjLZMCbFlpsSiztcHu4RG4WDweQ==
+{
+  "versi": 1,
+  "pendek": [],
+  "iklan": [],
+  "berkas": [],
+  "langkah": []
+}
